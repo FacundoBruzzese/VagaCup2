@@ -1,0 +1,3 @@
+3;soloqChallengue;nico  de la bombacha;League of Legends;Mon Dec 31 00:00:00 ART 2001;esperanza;paz;12;21;23;3000;drake
+2;worlds;riot;League of Legends;Fri Feb 01 00:00:00 ART 2002;EL MILAGRO;aprobar;2;57;91;29;dragon de infiernos
+1;mayor cs;valve;Counter-Strike;Fri Feb 01 00:00:00 ART 2002;EL MILAGRO;aprobar;9;57;91;ak-47;9

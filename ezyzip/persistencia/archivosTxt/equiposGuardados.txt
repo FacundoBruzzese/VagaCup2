@@ -1,0 +1,8 @@
+3;p3;p3;[p3, p3, p3, p3, p3];1;22;2
+4;p4;p4;[p4, p4, p4, p4, p4];1;2;21
+5;p5;p5;[p5, p5, p5, p5, p5];1;21;21
+6;p6;p6;[p6, p6, p6, p6, p6];1;2;2
+7;p7;p7;[p7, p7, p7, p7, p7];1;2;21
+8;p8;p8;[p8, p8, p8, p8, p8];1;21;21
+2;team;grefg;[miniboo, owo, owo, dasd, owo];1;1;5
+1;fn;ingleses;[boaster, pelado, chronicle, leo, alfajer];1;2;1
